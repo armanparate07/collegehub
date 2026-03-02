@@ -1,5 +1,4 @@
-# CodeIgniter system folder (if you have it)
-/system/
+
 
 # Application directories that should not be committed
 /application/config/database.php
