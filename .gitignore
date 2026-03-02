@@ -1,0 +1,34 @@
+# CodeIgniter system folder (if you have it)
+/system/
+
+# Application directories that should not be committed
+/application/config/database.php
+/application/config/config.php
+/application/config/secrets.php
+/application/logs/
+/application/cache/
+
+# Uploads (user-uploaded images, etc.)
+/assets/uploads/
+
+# Composer dependencies
+/vendor/
+composer.phar
+
+# OS generated files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE folders
+/.idea/
+/.vscode/
+*.sublime-*
+
+# Environment files (if you add dotenv later)
+.env
+.env.example
+
+# Backup files
+*.bak
+*.swp
